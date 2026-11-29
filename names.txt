@@ -17,7 +17,6 @@
 	{ UserId = 7166403060, Username = "Sensuya_San",       Name = "Senaida Sensuya",  Faction = "TITAN" },
 	{ UserId = 2474313058, Username = "Vanguard_Maya", Name = "Marian Riley",  Faction = "TITAN" },
 	{ UserId = 4866037683, Username = "Cool_JB3", Name = "John Brown",  Faction = "TITAN" },
-	{ UserId = 116821248, Username = "EpicExoticMemes",    Name = "John Roblox",     Faction = "TITAN" },
 	--Followers
 	{ UserId = 2736654516, Username = "riggityrommey",     Name = "Scott Bridges",    Faction = "FOLLOWERS" },
 	{ UserId = 667586003, Username = "Kingbloods_sister", Name = "Mavus Whitewood",  Faction = "FOLLOWERS" },
