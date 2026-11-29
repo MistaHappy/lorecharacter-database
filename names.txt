@@ -5,6 +5,7 @@
 	--{ UserId = 1292114208, Username = "KreepyMIke",        Name = "Mike Perez",       Faction = "PRISEC" },
 	{ UserId = 1179441438, Username = "CadeIceOfDeath",    Name = "Aaron Steele",     Faction = "PRISEC" },
 	{ UserId = 2418456148, Username = "Aegis_Videos",    Name = "Vytis Kazys",     Faction = "PRISEC" },
+	{ UserId = 177568254, Username = "QuestionabIeGspeed",    Name = "Branson",     Faction = "PRISEC" },
 	--TITAN
 	{ UserId = 64325587, Username = "MisterHappyFormals",      Name = "Erik Sol",    Faction = "TITAN" },
 	{ UserId = 1643291496, Username = "hotdogvemdor",      Name = "Henry Vencent",    Faction = "TITAN" },
