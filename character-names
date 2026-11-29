@@ -1,22 +1,32 @@
-35888590=Blacklisted, IM KOSd
-35910684=Blacklisted, IM KOSd
-35971145=Blacklisted, IM KOSd
-33703427=Blacklisted, IM KOSd
-32449315=Blacklisted, IM KOSd
-17361442=Blacklisted, IM KOSd
-
-35281193=The Monolith
-17347095=Shadow Reavers
-36068167=Wintersteel Legion
-12812724=Marshall, Carter & Dark
-7558953=CAD
-16880441=Paradox Research
-35769611=XOF || X Operations Force
-1001551888=Nightward Sentinel Order
-1094734357=Department of Specialized Warefare
-809395655=CI Insurgency
-12965522=Blood Dragon Operation
-35355903=Los Pollos
-13770176=Family Of Broken Antlers
-17159842=PRESS
-14965776=GRU Division "P"
+	--Prisec
+	{ UserId = 1500260034, Username = "supermatteobr",     Name = "John Krieg",       Faction = "PRISEC" },
+	{ UserId = 1846597646, Username = "MeltedTrap",        Name = "Samuel Sinclair",  Faction = "PRISEC" },
+	{ UserId = 1379849628, Username = "granddaughterssie", Name = "Sheila LeGrand",   Faction = "PRISEC" },
+	--{ UserId = 1292114208, Username = "KreepyMIke",        Name = "Mike Perez",       Faction = "PRISEC" },
+	{ UserId = 1179441438, Username = "CadeIceOfDeath",    Name = "Aaron Steele",     Faction = "PRISEC" },
+	{ UserId = 2418456148, Username = "Aegis_Videos",    Name = "Vytis Kazys",     Faction = "PRISEC" },
+	--TITAN
+	{ UserId = 64325587, Username = "MisterHappyFormals",      Name = "Erik Sol",    Faction = "TITAN" },
+	{ UserId = 1643291496, Username = "hotdogvemdor",      Name = "Henry Vencent",    Faction = "TITAN" },
+	{ UserId = 4461228458, Username = "BytnBazl",          Name = "Jack Kovac",       Faction = "TITAN" },
+	{ UserId = 94921705, Username = "SergeantReju21",    Name = "Kalias Reju",      Faction = "TITAN" },
+	{ UserId = 2336649286, Username = "mfgodf",            Name = "Michael Dumont",   Faction = "TITAN" },
+	{ UserId = 2312656504, Username = "TheRealKeneith",    Name = "Gregory House",    Faction = "TITAN" },
+	{ UserId = 2021882336, Username = "Danish_Vexorian",   Name = "Anders Jensen",    Faction = "TITAN" },
+	{ UserId = 656533130, Username = "sst3ph3nss",        Name = "Thane Blackmoor",  Faction = "TITAN" },
+	{ UserId = 7166403060, Username = "Sensuya_San",       Name = "Senaida Sensuya",  Faction = "TITAN" },
+	{ UserId = 2474313058, Username = "Vanguard_Maya", Name = "Marian Riley",  Faction = "TITAN" },
+	{ UserId = 4866037683, Username = "Cool_JB3", Name = "John Brown",  Faction = "TITAN" },
+	--Followers
+	{ UserId = 2736654516, Username = "riggityrommey",     Name = "Scott Bridges",    Faction = "FOLLOWERS" },
+	{ UserId = 667586003, Username = "Kingbloods_sister", Name = "Mavus Whitewood",  Faction = "FOLLOWERS" },
+	{ UserId = 22052005, Username = "CarbinChris", Name = "Charlotte Pembroke",  Faction = "FOLLOWERS" },
+	{ UserId = 879275256, Username = "Pneumatic_Amp", Name = "Valeriya Kuznetsova",  Faction = "FOLLOWERS" },
+	{ UserId = 154973633, Username = "mattmac56", Name = "Emrys Contanus",  Faction = "FOLLOWERS" },
+	--Ouroboros
+	{ UserId = 442168663, Username = "Sulfiie",           Name = "Dolichka Arkoviĉ", Faction = "OUROBOROS" },
+	{ UserId = 58756929, Username = "zombieracecar777",           Name = "William Grimes", Faction = "OUROBOROS" },
+	{ UserId = 137020953, Username = "junior1964",           Name = "Baron Saint", Faction = "OUROBOROS" },
+	--{ UserId = 22052005, Username = "CarbinChris",       Name = "Daniil Volkov",    Faction = "OUROBOROS" },
+	{ UserId = 1578815288, Username = "leanderx11",        Name = "Ben Vanderlinde",  Faction = "OUROBOROS" },
+	{ UserId = 137020953, Username = "junior1964",        Name = "Baron Junior",     Faction = "OUROBOROS" },
