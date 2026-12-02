@@ -7,7 +7,7 @@
 	{ UserId = 2418456148, Username = "Aegis_Videos",    Name = "Vytis Kazys",     Faction = "PRISEC" },
 	--TITAN
 	{ UserId = 64325587, Username = "MisterHappyFormals",      Name = "Erik Sol",    Faction = "TITAN" },
-	{ UserId = 1643291496, Username = "hotdogvemdor",      Name = "Henry Vencent",    Faction = "TITAN" },
+	{ UserId = 1643291496, Username = "hotdogvemdor",      Name = "Henry Cascara",    Faction = "TITAN" },
 	{ UserId = 4461228458, Username = "BytnBazl",          Name = "Jack Kovac",       Faction = "TITAN" },
 	{ UserId = 94921705, Username = "SergeantReju21",    Name = "Kalias Reju",      Faction = "TITAN" },
 	{ UserId = 2336649286, Username = "mfgodf",            Name = "Michael Dumont",   Faction = "TITAN" },
