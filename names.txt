@@ -26,7 +26,6 @@
 	--Ouroboros
 	{ UserId = 442168663, Username = "Sulfiie",           Name = "Dolichka Arkoviĉ", Faction = "OUROBOROS" },
 	{ UserId = 58756929, Username = "zombieracecar777",           Name = "William Grimes", Faction = "OUROBOROS" },
-	{ UserId = 137020953, Username = "junior1964",           Name = "Baron Saint", Faction = "OUROBOROS" },
 	--{ UserId = 22052005, Username = "CarbinChris",       Name = "Daniil Volkov",    Faction = "OUROBOROS" },
 	{ UserId = 1578815288, Username = "leanderx11",        Name = "Ben Vanderlinde",  Faction = "OUROBOROS" },
 	{ UserId = 137020953, Username = "junior1964",        Name = "Baron Junior",     Faction = "OUROBOROS" },
